@@ -92,5 +92,5 @@ Fontes importadas do Google Fonts:
 Para trocar, edite o link no `<head>` e as variáveis `--font-display` e `--font-body`.
 
 ## Contato
-- E-mail: contato@guidevtech.com.br
+- E-mail: guidevtech@gmail.com.br
 - WhatsApp: (00) 00000-0000
